@@ -1,0 +1,23 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+*.env
+
+# Node
+node_modules/
+build/
+dist/
+
+# VSCode
+.vscode/
+
+# Python packaging
+*.egg-info/
+
+# Docker
+*.log
